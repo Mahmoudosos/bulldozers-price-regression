@@ -2,6 +2,7 @@
 
 This project tackles the [Blue Book for Bulldozers dataset](https://www.kaggle.com/c/bluebook-for-bulldozers), a Kaggle competition focused on predicting the auction sale price of heavy equipment.  
 The goal is to build a **reproducible machine learning workflow** that cleans, explores, models, and interprets structured tabular data.
+data link: https://drive.google.com/drive/folders/1_xPovgXvhUe9SSXtw_x3dJjJAOoFbRu_?usp=sharing
 
 ###  Key Steps
 - **Exploratory Data Analysis (EDA):** Missing value analysis, feature distributions, categorical vs numeric feature handling.  
